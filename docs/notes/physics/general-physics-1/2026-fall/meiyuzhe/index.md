@@ -9,7 +9,7 @@ repositoryTabs:
     file: content/repository-tabs/physics/general-physics-1/2026-fall/meiyuzhe/physics-1-notes.toc.json
     source:
       label: PDF (2026-12-05)
-      url: https://github.com/westlake-drawer/general-physics-1-notes/releases/download/v1.0.0/general-physics-1-notes.pdf
+      url: https://github.com/yuzhe-Mei/general-physics-I/releases/download/v1.0.0/general-physics-1-notes.pdf
 ---
 
 # General Physics 1
@@ -18,8 +18,8 @@ Handwritten lecture notes by **梅雨哲 (Mei Yuzhe)** for the Fall 2026 General
 Physics 1 course at Westlake University, recorded from 1 September to
 3 December 2026.
 
-- Repository: [general-physics-1-notes](https://github.com/westlake-drawer/general-physics-1-notes)
-- PDF: [2026-12-05 release](https://github.com/westlake-drawer/general-physics-1-notes/releases/tag/v1.0.0)
+- Repository: [general-physics-I](https://github.com/yuzhe-Mei/general-physics-I)
+- PDF: [2026-12-05 release](https://github.com/yuzhe-Mei/general-physics-I/releases/tag/v1.0.0)
   (52 scanned pages)
 
 ## Overview
