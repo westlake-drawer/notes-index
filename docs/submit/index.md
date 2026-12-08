@@ -33,13 +33,13 @@ slug: /submit/repository
 
 <Bi en="If the notes follow a course, name the course and the term (for example, *Calculus, 2025–2026*) so we can place them under the right subject." zh="如果笔记对应某门课，请写明课程与学期（例如 *Calculus, 2025–2026*），方便我们放到正确的学科下。" />
 
-## <Bi en="What happens next" zh="接下来会发生什么" />
+## <Bi en="GitHub workflow" zh="GitHub 提交流程" />
 
-1. <Bi en="You open a submission issue with the link and a one-line description." zh="你提交一个 issue，附上仓库链接与一句话说明。" />
-2. <Bi en="A maintainer checks the repository against the list above — usually a few days." zh="维护者对照上面的清单检查仓库，通常需要几天。" />
-3. <Bi en="If it fits, we add a page under the matching subject and link back to your repository. If it does not, we say which item it failed on." zh="符合要求的话，我们会在对应学科下新增页面并回链到你的仓库；不符合时会说明卡在哪一条。" />
+1. <Bi en="Fork `westlake-drawer/notes-index` and create a branch for your change." zh="Fork `westlake-drawer/notes-index`，并为这次改动新建一个分支。" />
+2. <Bi en="Add or update the note set under `docs/notes/<subject>/<course>/<term>/<author>/index.md`, and declare the PDF in its frontmatter." zh="在 `docs/notes/<subject>/<course>/<term>/<author>/index.md` 添加或更新笔记集，并在 frontmatter 中声明 PDF。" />
+3. <Bi en="Run `npm test`, `npm run build`, and `git diff --check`; then open a pull request against `main`. After merge, publish updates the catalog and matches repository contributions to your GitHub login." zh="运行 `npm test`、`npm run build` 和 `git diff --check`，然后向 `main` 开 pull request；合并并发布后，目录会更新，仓库贡献会按 GitHub 登录名匹配到个人贡献页。" />
 
-<Bi en="Maintainers are students doing this in their own time; nothing here is a service-level promise. Corrections and updates afterwards go through the same issue." zh="维护者是利用自己时间做这件事的学生，这里没有任何服务等级承诺。之后的更正与更新同样走 issue。" />
+<Bi en="Maintainers are students doing this in their own time; nothing here is a service-level promise. Corrections and updates afterwards go through the same pull-request flow." zh="维护者是利用自己时间做这件事的学生，这里没有任何服务等级承诺。之后的更正与更新同样走 pull request 流程。" />
 
 ## <Bi en="Rights" zh="权利" />
 
