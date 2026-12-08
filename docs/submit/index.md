@@ -1,15 +1,15 @@
 ---
-title: Submit a resource
+title: Submit a GitHub repository
 description: How to get a course-note repository or a tool listed on this site.
-sidebar_label: Submit
-slug: /submit
+sidebar_label: Submit a repository
+slug: /submit/repository
 ---
 
-# <Bi en="Submit a resource" zh="提交资源" />
+# <Bi en="Submit a GitHub repository" zh="提交 GitHub 仓库" />
 
-<Bi en="This site is an index. It links to repositories that other people maintain; it does not host files. Submitting means asking us to **list your repository**, not to upload it." zh="本站是索引。它链接到由他人维护的仓库，本身不托管文件。提交的意思是请我们收录你的仓库，而不是上传文件。" />
+<Bi en="Westlake Drawer now accepts two kinds of submissions: a PDF uploaded directly to Course Notes, or an existing public GitHub repository. This page covers the repository listing flow." zh="Westlake Drawer 现在接受两种提交：直接上传到 Course Notes 的 PDF，或已有的公开 GitHub 笔记仓库。本页说明仓库收录流程。" />
 
-<SubmitButtons />
+<Bi en="If you want to upload a PDF instead, use the [PDF upload page](/submit/upload)." zh="如果你想直接上传 PDF，请使用[PDF 上传页](/submit/upload)。" />
 
 ## <Bi en="What we list" zh="我们收录什么" />
 
