@@ -18,7 +18,7 @@ slug: /submit/repository
 
 ## <Bi en="What we do not list" zh="我们不收录什么" />
 
-- <Bi en="Problem sets, solution keys, or past exam papers." zh="题集、答案册与往年试题。" />
+- <Bi en="Problem sets, solution keys, and past exam papers are not accepted for now. A dedicated section for these is planned for a later release." zh="题集、答案册与往年试题目前暂不接收；后续会开设专门分区处理这些内容。" />
 - <Bi en="Instructor slides, handouts, or recordings uploaded without written permission." zh="未经书面许可上传的教师课件、讲义或录音。" />
 - <Bi en="Private repositories, credentials, or anything containing personal data." zh="私有仓库、凭据，或任何含个人数据的内容。" />
 
